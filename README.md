@@ -41,5 +41,5 @@ Geely/Belgee. **Один APK для Android 9 и Android 11** (`minSdk 28`,
 ## История версий
 
 Подробно — [CHANGELOG.md](CHANGELOG.md). В [Releases](https://github.com/Aowa048/geely-sound-updates/releases)
-лежит только актуальная сборка; более ранние удалены, их изменения остались в
-истории. Исходного кода здесь нет.
+можно скачать последнюю сборку; история изменений — в CHANGELOG.md. Исходного
+кода здесь нет.
